@@ -1,1 +1,1 @@
-[Les personnages](./Characters.md)
+[Les personnages](Characters.md)
