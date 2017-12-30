@@ -1,1 +1,1 @@
-[Poney](./Characters/Poney.md)
+[Poney](Characters/Poney.md)
