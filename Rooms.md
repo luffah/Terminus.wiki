@@ -7,11 +7,11 @@ le Poney vous donnes des conseils
 apprentissage 'man' 'help'
 # Le portail
 # Le village de Terminus
-    ## La boutique artisanal
+## La boutique artisanal
 apprentissage 'touch' 'cp'
-    ## Le marché
+## Le marché
 apprentissage 'rm', 'mkdir' et accessoirement 'unzip' (en fouillant dans le sac à dos)
-    ## La bibliothèque
+## La bibliothèque
 apprentissage 'grep' // il serait intéressant d'en faire le reflet d'une bibliothèque moderne (avec rayon CD)
 # Le pont
 il faut ajouter une planche pour passer
