@@ -1,1 +1,1 @@
-[Les personnages](Characters.md)
+[Les personnages](https://github.com/luffah/Terminus/wiki/Characters)
