@@ -1,1 +1,0 @@
-[Les personnages](https://github.com/luffah/Terminus/wiki/Characters)
