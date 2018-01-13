@@ -1,5 +1,28 @@
+# Prelude
+"""
+  La dernière chose dont je me souviens,
+  c'est que j'étais dans la salle informatique.
+
+  Il y avait ce fichier qu'il fallait que j'efface à tout prix.
+  Mais où le trouver ? il y avait des dossiers dans tous les sens.
+"""
+"""
+  J'avais beau regarder la notice... 
+  Au bout d'un moment, j'étais hors de moi.
+  
+  Et puis, brusquement tous les machines se sont éteintes. 
+  Impossible d'utiliser les ordinateurs.
+"""
+
 # Chapitre 1 - acte 1
 ## 1.1.1 - Lieu - (conditions) 
+"""
+  Tu as l'air d'être une personne turbulente.
+  Je vais te ramener chez toi.
+  Quel est ton nom ?
+  Où habites tu ?
+"""
+
 
 # Chapitre 1 - acte 2
 # Chapitre 1 - acte 3
