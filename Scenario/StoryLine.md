@@ -30,7 +30,7 @@ Une partie des personnes pensent que c'est un·e utilisateur·trice car aucun dr
 ### Mandi
 * Univers : "Système" et "Réalité"
 * Origine du nom ? (anagramme de 'Admin')
-* Qui c'est ? «méchant·e» administrateur·trice système de la salle informatique de l'école;
+* Qui c'est ? « méchant·e » administrateur·trice système de la salle informatique de l'école;
 * Motivations ? protéger son parc informatique; se débarasser des personnes génantes
 * Ses points faibles ? procédures; doit rendre des comptes au chef d'établissement
 * Avec quoi ? Son mode d'action ? emprisonnement et suppression
@@ -110,7 +110,7 @@ Les droits représentent ce qu'un individu est capable de faire.
 Il est impossible d'outrepasser ses droits.
 
 ## Sudo
-Si l'autorisation a été effectué, il est possible d'utiliser d'utiliser `sudo` pour outrepasser ses droits.
+Si l'autorisation a été effectuée, il est possible d'utiliser d'utiliser `sudo` pour outrepasser ses droits.
 Bien entendu, rare sont les personnes au courant de cela.
 
 ## Les commandes
@@ -136,9 +136,9 @@ Ensuite, on complexifie l'histoire pour enlever le côté manichéen.
 * ADJUVANTS (pourquoi cette aide ?): indirectement les habitants du système
 * OPPOSANTS (pourquoi ? quel conflit ?): l'admin ET l'incapacité à utiliser le système
 * Morale :
-    * sudo : inutile de pouvoir utiliser des commandes puissantes si on ne sait pas ce que ça fait
+    * sudo : inutile de pouvoir utiliser des commandes "puissantes" si on ne sait pas ce que ça fait
     * pouvoir de la créativité
-    * (pouvoir de l'amitié comme dans UnderTale)
+    * pouvoir de l'entraide
 
 ## L'histoire expliquée par l'admin
 * OBJETS : sudo script - commande secrète pour se débarasser des trolls qui tyranisent la village
@@ -206,13 +206,13 @@ Commandes ou fichiers types à découvrir : touch, cp, rm, mkdir, unzip
 
 On trouve les personnages suivants dans le centre ville :
 
-* le maire : un canard plein de sagesse
-* le centenaire  au courant des dernières nouvelles
-* la mère dont l'enfant a été kidnappé : elle est venu au centre-village pour trouver de l'aide
-* l'artisane : très occupée dans ses réalisations de pointe, elle est habituellement aidée par son assistant, lequel semble aussi avoir disparu.
-* le marchand : malgré le malaise qui vous prend quand vous rencontrer ce vendeur, vous ferez de bonnes affaire avec lui
-* le bibliothécaire 
-* le lutin Grep 
+* le maire : un canard plein de sagesse;
+* le centenaire  au courant des dernières nouvelles;
+* la mère dont l'enfant a été kidnappé : elle est venue au centre-village pour trouver de l'aide;
+* l'artisane : très occupée dans ses réalisations de pointe, elle est habituellement aidée par son assistant, lequel semble aussi avoir disparu;
+* le marchand : malgré le malaise qui vous prend quand vous rencontrer ce vendeur, vous ferez de bonnes affaires avec lui;
+* le bibliothécaire;
+* le lutin Grep.
 
 
 Et à la périphérie, on a :
