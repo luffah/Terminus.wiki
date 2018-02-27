@@ -1,6 +1,6 @@
 ## Des interpréteurs de lignes de commandes faciles
-* 'fish'
-* 'xonsh' pour les personnes déjà familiarisées avec Python
+* '[fish](http://fishshell.com/)'
+* '[xonsh](http://xon.sh/)' pour les personnes déjà familiarisées avec Python
 
 ## Des programmes d'apprentissages
 * https://cmdchallenge.com/#/last_lines
@@ -9,3 +9,10 @@
 
 ## plus de commandes
 * pushd - popd / une autre façon de passer à d'autres répertoires
+
+
+
+## Autres ressources
+
+https://github.com/oilshell/oil/wiki/Interactive-Shell
+https://github.com/oilshell/oil/wiki/ExternalResources
