@@ -9,7 +9,7 @@
 
 ## plus de commandes
 * pushd - popd / une autre façon de passer à d'autres répertoires
-
+* mkdir -p test/{a,b}/c
 
 
 ## Autres ressources
