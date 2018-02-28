@@ -16,3 +16,12 @@
 
 https://github.com/oilshell/oil/wiki/Interactive-Shell
 https://github.com/oilshell/oil/wiki/ExternalResources
+
+## Configuration pour débuter
+Dans le fichier .bashrc :
+```shell
+set ignorecase on
+alias 'rm=rm -i'
+```
+
+
