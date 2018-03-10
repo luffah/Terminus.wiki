@@ -1,10 +1,24 @@
 On répertorie ici les idées de games design.
 
+Méthodologie
+============
+{pour expliquer concretement on va prendre en exemple l'action de sauter dans un jeu de plateforme}
+
+Chaque interaction (élément) du jeu répond aux questions suivantes de manière amusante : 
+- quel retour visuel / sonore ?
+    - {"boing" + posture particulière du personnage}
+- quel intérèt pour la·le joueur·joueuse ?
+    - quel modification de l'environnement ?
+    - peut on découvrir de nouvelles choses ?
+    - {en sautant sur un bloc, on peut accéder à des choses nouvelles chose; en tapant sur le bloc (aléatoire) on peut trouver des bonus qui transforme les propriétés du jeu}
+ 
+
+
+
 
 Tout au long du jeu
 ===================
-L'interface se plie au terminal
-
+L'interface correspond à la ligne de commande shell (bash ou autre).
 
 
 Pour découvrir les touches
