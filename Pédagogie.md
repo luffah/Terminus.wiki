@@ -3,6 +3,9 @@
 Cette page réunit les réflexions sur les objectifs pédagogiques du jeu : qu'est-ce qu'on apprend, à quel rythme et dans quels détails. Ces objectifs viendront nourrir la "gamification", pour concevoir des tâches et des épreuves adaptées. !! Le [scenario](https://github.com/luffah/Terminus/wiki/Scenario) et le parcours du jeu font l'objet de pages dédiées.
 
 Les objectifs peuvent être réunis par "niveau" pour construire l'avancée de l'utilisateur.
+## Profils cibles
+1. Etudiant en environnement "verrouillé"
+2. Utilisateur sur sa machine (admin débutant)
 
 ## Types de commandes à apprendre
 ### Niveau 1
@@ -14,6 +17,7 @@ Les objectifs peuvent être réunis par "niveau" pour construire l'avancée de l
 * ? gestion du réseau et interfaces ?
 * ? gestion des disques ?
 * ? paquets et applications ?
+* ? Utilisation PIP hors mode admin ?
 
 ## Concepts à apprendre
 
