@@ -52,5 +52,6 @@ La pédagogie doit aussi être "appliquée", pour favoriser l'apprentissage : le
 | sudo | 1 | Oui |   |   |
 | help | 1 |   |   |   |
 | man | 1 |   |   |   |
+| history | 1 |   |   |   |
 |   |   |   |   |  |
 
