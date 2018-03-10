@@ -36,13 +36,13 @@ La pédagogie doit aussi être "appliquée", pour favoriser l'apprentissage : le
 
 | Cmd | Niveau | Intégré | Comm. | ?|
 |:---:|---|---:|---|---|
-| ls | 1 | Oui  |   |   |
-| cd | 1 |   |   |   |
+| ls | 1 | Oui |   |   |
+| cd | 1 |  Oui |   |   |
 | pwd | 1 | Oui |   |   |
-| mv | 1 |   |   |   |
-| rm | 1 |   |   |   |
+| mv | 1 |  Oui |   |   |
+| rm | 1 |  Oui |   |   |
 | cat | 1 |   |   |   |
-| grep | 1 |   |   |   |
+| grep | 1 | Oui  |   |   |
 | touch | 1 |   |   |   |
 | mkdir | 1 | Oui |   |   |
 | less | 1 |   |   |   |
@@ -52,9 +52,9 @@ La pédagogie doit aussi être "appliquée", pour favoriser l'apprentissage : le
 | sudo | 1 | Oui |   |   |
 | help | 1 |   |   |   |
 | man | 1 |   |   |   |
+| whatis | 2 | non |   |   |
 | history | 1 | non |   |   |
 | fc | 1 | non |   |   |
 | which | 2 | non |   |   |
-
 |   |   |   |   |  |
 
