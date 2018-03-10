@@ -35,7 +35,7 @@ La pédagogie doit aussi être "appliquée", pour favoriser l'apprentissage : le
 ## Liste des commandes
 
 | Cmd | Niveau | Intégré | Comm. | ?|
-|---|---|---|---|---|
+|:---:|---|---:|---|---|
 | ls | 1 | Oui  |   |   |
 | cd | 1 |   |   |   |
 | pwd | 1 | Oui |   |   |
