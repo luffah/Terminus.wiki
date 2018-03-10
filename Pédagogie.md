@@ -56,5 +56,9 @@ La pédagogie doit aussi être "appliquée", pour favoriser l'apprentissage : le
 | history | 1 | non |   |   |
 | fc | 1 | non |   |   |
 | which | 2 | non |   |   |
+| apt-get (ou autres ?) | 2 | non |   |   |
+| passwd | 2 | non |   |   |
+| useradd | 2 | non |   |   |
+| chmod | 2 | non |   |   |
 |   |   |   |   |  |
 
