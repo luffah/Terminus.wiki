@@ -1,3 +1,5 @@
+#Bienvenue dans le wiki Terminus
+
 # Objectifs pédagogiques 
   - partie décidée
   - partie ouverte / contribution
