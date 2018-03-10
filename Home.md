@@ -1,5 +1,10 @@
 # Bienvenue dans le wiki Terminus
 
+Ce projet est décomposé en trois axes complémentaires, qui demandent des compétences assez variées : 
+1. Pédagogie : que cherchons-nous à enseigner au joueur ?
+2. Game Design : quel univers, quel jeu mettons-nous en place pour "faire avancer" le joueur ?
+3. Mise en œuvre du jeu : quelles technologies et quelle production pour le jeu ?
+
 ## Objectifs pédagogiques 
   - partie décidée
   - partie ouverte / contribution
