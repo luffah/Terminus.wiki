@@ -20,6 +20,7 @@ Tout au long du jeu
 ===================
 L'interface correspond à la ligne de commande shell (bash ou autre).
 
+Une logique "Arcade" avec un compte de points peut être proposée, pour inciter le joueur à réaliser les tâches annexes/quêtes supplémentaires. 
 
 Pour découvrir les touches
 ===========================
