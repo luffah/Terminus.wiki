@@ -4,41 +4,43 @@ Cette page réunit les réflexions sur les objectifs pédagogiques du jeu : qu'e
 
 Les objectifs peuvent être réunis par "niveau" pour construire l'avancée de l'utilisateur.
 
-### Types de commandes à apprendre
+## Types de commandes à apprendre
+### Niveau 1
 * Système de fichiers
 * Modification des fichiers, dossiers et droits
 
-
+### Niveau 2
 * ? gestion des utilisateurs et groupes ?
 * ? gestion du réseau et interfaces ?
 * ? gestion des disques ?
 * ? paquets et applications ?
 
-### Concepts à apprendre
+## Concepts à apprendre
+
 * Tout est fichier
 * Contrôle du Terminal
 * Structure d'un projet : readme, MakeFile ...
 * ?
 
-### Liste des commandes
+## Liste des commandes
 
 | Cmd | Niveau | Intégré | Comm. | ?|
 |---|---|---|---|---|
 | ls | 1 | Oui  |   |   |
 | cd | 1 |   |   |   |
+| pwd | 1 | Oui |   |   |
 | mv | 1 |   |   |   |
 | rm | 1 |   |   |   |
 | cat | 1 |   |   |   |
 | grep | 1 |   |   |   |
 | touch | 1 |   |   |   |
+| mkdir | 1 | Oui |   |   |
 | less | 1 |   |   |   |
-| help | 1 |   |   |   |
-| unzip | 1 |   |   |   |
-| exit | 1 |   |   |   |
-| cat | 1 |   |   |   |
+| unzip | 2 |   |   |   |
+| exit | 2 |   |   |   |
 | ./ | 1 | Oui |   |   |
 | sudo | 1 | Oui |   |   |
-| mkdir | 1 | Oui |   |   |
-| pwd | 1 | Oui |   |   |
+| help | 1 |   |   |   |
+| man | 1 |   |   |   |
 |   |   |   |   |  |
 
