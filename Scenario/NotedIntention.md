@@ -1,20 +1,20 @@
 # Le jeu
-* GamePlay : exploration utilisant la ligne de commande.
-* Objectif du jeu : une personne ayant finit le jeu se sent capable d'utiliser la ligne de commande avec un terminal GNU/Linux pour gérer les dossiers; compiler et lancer des applications.
+* GamePlay : exploration, utilisant la ligne de commande (texte)
+* Objectif du jeu : une personne ayant fini le jeu devrait se sentir capable d'utiliser la ligne de commande avec un terminal GNU/Linux, en lien avec les [objectifs pédagogiques](https://github.com/luffah/Terminus/wiki/P%C3%A9dagogie).
 * Genre scénaristique : Aventure; Science-fiction; Comédie / Parodie
 
 ## Thèmes abordés
 * Lutte contre un antagoniste tout puissant;
 * Parodie des rôles 'administrateur' et 'utilisateur' sous GNU/Linux;
-* (Magie;)
+* (Magie)
 * Entraide.
 
 # Description du scénario avec des outils de construction d'histoire
 
-Le jeu est une parodie des aventures de sciences fictions, des rôles unix et des RPG pseudo médiévaux.
+Le jeu est une parodie des aventures de science-fiction, des rôles UNIX et des RPG pseudo médiévaux.
 Dans un premier temps on fait passer la structure de l'histoire pour un quelque chose de simplement manichéen.
 
-Dans ce sens, le schéma du sujet qui poursuit un quête simple (actanciel).
+Dans ce sens, le schéma du sujet qui poursuit une quête simple (actanciel).
 
 Le DESTINATEUR demande au HÉROS d'aller chercher un OBJET pour sauver le DESTINATAIRE.
 Dans sa quête, le SUJET reçoit l'aide d'ADJUVANTS et doit combattre les OPPOSANTS.
