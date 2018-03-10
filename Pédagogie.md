@@ -14,14 +14,31 @@ Les objectifs peuvent être réunis par "niveau" pour construire l'avancée de l
 * ? gestion des disques ?
 * ? paquets et applications ?
 
-### Liste des commandes
-
-| Cmd | Niveau | Utilisé | 4 | 5 |
-|---|---|---|---|---|
-|  ls | 1  | Oui  |   |   |
-|   |   |   |   |   |
-|   |   |   |   | A |
 ### Concepts à apprendre
 * Tout est fichier
 * Contrôle du Terminal
+* Structure d'un projet : readme, MakeFile ...
 * ?
+
+### Liste des commandes
+
+| Cmd | Niveau | Intégré | Comm. | ?|
+|---|---|---|---|---|
+| ls | 1 | Oui  |   |   |
+| cd | 1 |   |   |   |
+| mv | 1 |   |   |   |
+| rm | 1 |   |   |   |
+| cat | 1 |   |   |   |
+| grep | 1 |   |   |   |
+| touch | 1 |   |   |   |
+| less | 1 |   |   |   |
+| help | 1 |   |   |   |
+| unzip | 1 |   |   |   |
+| exit | 1 |   |   |   |
+| cat | 1 |   |   |   |
+| ./ | 1 | Oui |   |   |
+| sudo | 1 | Oui |   |   |
+| mkdir | 1 | Oui |   |   |
+| pwd | 1 | Oui |   |   |
+|   |   |   |   |  |
+
