@@ -60,5 +60,7 @@ Parmi les objectifs ultérieurs, on peut s'inspirer des commandes notées sur le
 | passwd | 2 | non |   |   |
 | useradd | 2 | non |   |   |
 | chmod | 2 | non |   |   |
+| pipe | 2 | non |   |   |
+| > < | 2 | non |   |   |
 |   |   |   |   |  |
 
