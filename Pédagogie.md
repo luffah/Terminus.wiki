@@ -2,7 +2,7 @@
 
 Cette page réunit les réflexions sur les objectifs pédagogiques du jeu : qu'est-ce qu'on apprend, à quel rythme et dans quels détails. Ces objectifs viendront nourrir la "gamification", pour concevoir des tâches et des épreuves adaptées. !! Le [scenario](https://github.com/luffah/Terminus/wiki/Scenario) et le parcours du jeu font l'objet de pages dédiées. Les objectifs peuvent être réunis par "niveau" pour construire l'avancée de l'utilisateur. Chaque niveau pourrait faire l'objet d'une quête spécifique (éventuellement développée en extension au jeu de base ?), ce qui peut séquencer le jeu.
 
-Une logique "Arcade" avec un compte de points peut être proposée, pour inciter le joueur à réaliser les tâches annexes/quêtes supplémentaires.
+Une logique "Arcade" avec un compte de points peut être proposée, pour inciter le joueur à réaliser les tâches annexes/quêtes supplémentaires. Parmi les objectifs ultérieurs, on peut s'inspirer du [Cube Pense-Bête pour Ubuntu](http://www.progeek.fr/cube-pense-bete-pour-distribution-linux/).
 
 ### Lien avec le réel
 La pédagogie doit aussi être "appliquée", pour favoriser l'apprentissage : les commandes dans l'univers du jeu devraient être remises en pratique par le joueur sur un **vrai** système. Ainsi, à la fin de chaque niveau, il pourrait être suggéré de "faire une pause" et aller tester les commandes ailleurs.
