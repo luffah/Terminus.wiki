@@ -1,11 +1,11 @@
-#Bienvenue dans le wiki Terminus
+# Bienvenue dans le wiki Terminus
 
-# Objectifs pédagogiques 
+## Objectifs pédagogiques 
   - partie décidée
   - partie ouverte / contribution
 
 
-# Scenario
+## Scenario
 Les contributions sont bienvenues.
  
 On construit le scénario avec le même type de méthodologie que pour un film.
