@@ -9,6 +9,7 @@ Ce projet est décomposé en trois axes complémentaires, qui demandent des comp
 
 ## Scenario
 Les contributions sont bienvenues.
+(Je vous recommande de consulter les [règles de contributions](https://github.com/luffah/Terminus/wiki/R%C3%A8gles-de-contributions))
 
 ###### L'univers
 * [les personnages](https://github.com/luffah/Terminus/wiki/Personnages)
