@@ -1,4 +1,30 @@
-On répertorie ici les idées de games design.
+# Idée de Game design 
+
+La "Gamification" du terminal se base, d'une part :
+
+* sur les raisons qui rendent son utilisation ennuyeuse :
+    * utilisation purement analytique : implication émotionnelle;
+    * pas de raison de s'y mettre : récompenses et histoire; 
+    * pas de retours visuels : des images et des sons pour l'ambiance;
+    * peur de casser le système : univers verrouillé;
+* sur ce qui rend la ligne de commande intéressante :
+    * liberté d'action;
+    * autocompletion qui dépile des possibilités ad-hoc;
+    * (possibilité de faire des scripts).
+
+L'univers du terminal est représentable dans un jeu :
+
+* système de fichier : lieux, personnages, et objets
+* commandes : actions du jeu
+* les pages de "man" : un manuel d'utilisation magique
+
+Parce que l'interface est similaire, on choisit le format du jeux d'aventure textuel:
+
+* exploration et résolution d'énigmes en ligne de commande ;
+* ce genre vidéo ludique demande seulement du bon sens et peu de curiosité.
+
+
+On répertorie ici les idées pour améliorer games design.
 
 Méthodologie
 ============
