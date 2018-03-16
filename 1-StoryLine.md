@@ -1,3 +1,15 @@
+# Description du scénario avec des outils de construction d'histoire
+
+Le jeu est une parodie des aventures de science-fiction, des rôles UNIX et des RPG pseudo médiévaux.
+Dans un premier temps on fait passer la structure de l'histoire pour un quelque chose de simplement manichéen.
+
+Dans ce sens, le schéma du sujet qui poursuit une quête simple (actanciel).
+
+Le DESTINATEUR demande au HÉROS d'aller chercher un OBJET pour sauver le DESTINATAIRE.
+Dans sa quête, le SUJET reçoit l'aide d'ADJUVANTS et doit combattre les OPPOSANTS.
+
+Ensuite, on complexifie l'histoire pour enlever le côté manichéen.
+
 
 # Idée concrète (Story Line)
 Sure, une jeune personne, se retrouve piégée dans un univers virtuel et fantaisiste après avoir approché de trop près les ordinateurs de la salle informatique de l'école.
