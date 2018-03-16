@@ -1,17 +1,48 @@
-**Terminus**, en tant que jeu, a pour but d'aider les utilisateurs à prendre en main la ligne de commande (ou CLI pour `Command-Line Interface`), qui est un réel outil de contrôle d'un ordinateur utilisant un système UNIX.
+Le jeu **Terminus** a pour objectif pédagogique d'aider les joueurs-joueuses à prendre en main la ligne de commande (ou _CLI_ pour _Command-Line Interface_), qui est un réel outil pour reprendre le contrôle de son ordinateur. 
 
-Cette page réunit les réflexions sur les objectifs pédagogiques du jeu : qu'est-ce qu'on apprend, à quel rythme et dans quels détails. Ces objectifs viendront nourrir la "gamification", pour concevoir des tâches et des épreuves adaptées. !! Le [scenario](https://github.com/luffah/Terminus/wiki/Scenario) et le parcours du jeu font l'objet de pages dédiées. Les objectifs peuvent être réunis par "niveau" pour construire l'avancée de l'utilisateur. Chaque niveau pourrait faire l'objet d'une quête spécifique (éventuellement développée en extension au jeu de base ?), ce qui peut séquencer le jeu.
+Cette page réunit les réflexions sur les objectifs pédagogiques du jeu : 
+* qu'est-ce qu'on apprend ?
+* à quel rythme ?
+* avec quel niveau de détails ?
 
-### Lien avec le réel
-La pédagogie doit aussi être "appliquée", pour favoriser l'apprentissage : les commandes dans l'univers du jeu devraient être remises en pratique par le joueur sur un **vrai** système. Ainsi, à la fin de chaque niveau, il pourrait être suggéré de "faire une pause" et aller tester les commandes ailleurs.
+Ces objectifs serviront de base au [scénario du jeu](https://github.com/luffah/Terminus/wiki/Scenario), et pour concevoir des [phases tutorielles](https://github.com/luffah/Terminus/wiki/Apprentissage_des_commandes) et des [épreuves](https://github.com/luffah/Terminus/wiki/Enigmes) adaptées.
+
+######  Tâches relatives de la page
+- [x] Création
+- [x] Ajout des idées - ici, tu tutoies
+- [ ] Idées en cours de maturations - ici, tu tutoies
+- [ ] Validation
 
 
+### Structuration des objectifs
+On réunit les objectifs par "niveau" pour construire l'avancée de l'utilisateur-utilisatrice.
 
-## Profils cibles
-1. Etudiant en environnement "verrouillé"
-2. Utilisateur sur sa machine (admin débutant)
+La règle tacite est que **le conclusion du jeu doit permettre d'atteindre un niveau de base**.
+Les savoirs-faire plus spécifiques font l'objet de quêtes annexes (soit intégrés dans le jeu de base soit en extension).
 
-## Types de commandes à apprendre
+##### Comment faire un lien avec le monde réel ?
+Pour mettre en pratique les commandes sur un **vrai** système, tu peux : 
+* à la fin de chaque niveau, suggérer de "faire une pause" et aller tester les commandes ailleurs.
+* à la fin du jeu ou de la quềte, renvoyer sur des sites, jeux ou outils relatifs aux savoirs-faire explorés
+
+##### Quel public pour l'objectif ?
+Le jeu de base s'adresse à tous les publics suivants.
+* Personnes sachant lire de manière autonome, mais peu habituées aux ordinateurs de bureaux.
+* Personnes découvrant GNU/linux, utilisant déjà une interface graphique.
+* Utilisateur·ice·s confirmé·e·s souhaitant revoir les bases ou faire un atelier découverte.
+* (avec lecteur d'écran) Personnes malvoyantes.
+* (avec lecteur d'écran) Personnes déscolarisées, peu habiles avec un clavier.
+
+Pour les quêtes annexes, on fera attention à rester inclusif tant que cela reste pertinent.
+En cas de prérequis à une quête annexe, tu veillera à les indiquer afin de consolider le flux narratif.
+(Il s'agit d'éviter que la quête ne soit accessible qu'en déambulant par hazard dans des espaces/lieux liés à un passage de l'histoire passé)
+
+##### Et techniquement parlant, quel profils utilisateurs ?
+1. Utilisateur·trice dans environnement "verrouillé"
+2. Utilisateur·trice administrateur·trice de sa machine (débutant)
+
+# Les choses à faire découvrir
+## Types de commandes
 ### Niveau 1
 * Système de fichiers
 * Modification des fichiers, dossiers et droits
@@ -25,15 +56,12 @@ La pédagogie doit aussi être "appliquée", pour favoriser l'apprentissage : le
 
 Parmi les objectifs ultérieurs, on peut s'inspirer des commandes notées sur le [Cube Pense-Bête pour Ubuntu](http://www.progeek.fr/cube-pense-bete-pour-distribution-linux/).
 
-## Concepts à apprendre
-
-* Tout est fichier
-* Contrôle du Terminal
+## Concepts à faire découvrir
+* Tout donnée est liée à un fichier
+* La prise en main contrôle du Terminal
 * Structure d'un projet : readme, MakeFile ...
-* ?
 
 ## Liste des commandes
-
 | Cmd | Niveau | Intégré | Comm. | ?|
 |:---:|---|---:|---|---|
 | ls | 1 | Oui |   |   |
