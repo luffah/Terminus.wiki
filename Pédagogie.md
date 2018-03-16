@@ -73,17 +73,17 @@ Parmi les objectifs ultérieurs, on peut s'inspirer des commandes notées sur le
 | pwd | 1 | Oui |   |   |
 | mv | 1 |  Oui |   |   |
 | rm | 1 |  Oui |   |   |
-| cat | 1 |   |   |   |
+| cat | 1 | Oui  |   |   |
 | grep | 1 | Oui  |   |   |
-| touch | 1 |   |   |   |
+| touch | 1 | Oui  |   |   |
 | mkdir | 1 | Oui |   |   |
-| less | 1 |   |   |   |
-| unzip | 2 |   |   |   |
-| exit | 2 |   |   |   |
+| less | 1 |  Oui |   |   |
+| unzip | 2 | Oui  |   |   |
+| exit | 2 | Oui  |   |   |
 | ./ | 1 | Oui |   |   |
-| sudo | 1 | Oui |   |   |
-| help | 1 |   |   |   |
-| man | 1 |   |   |   |
+| sudo | 1 | Pas utilisable |   |   |
+| help | 1 | Oui  |   |   |
+| man | 1 | Oui  |   |   |
 | whatis | 2 | non |   |   |
 | history | 1 | non |   |   |
 | fc | 1 | non |   |   |
