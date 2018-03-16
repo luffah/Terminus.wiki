@@ -3,7 +3,7 @@
 Ce projet est décomposé en trois axes complémentaires, qui demandent des compétences assez variées : 
 1. [Pédagogie](https://github.com/luffah/Terminus/wiki/P%C3%A9dagogie) : que cherchons-nous à faire découvrir au joueur ?
 2. [Scénario](https://github.com/luffah/Terminus/wiki/Home#Scenario) : quel univers ? (voir plus bas)
-3. Game Design : que mettons-nous en place pour "faire avancer" le joueur ?
+3. [Game Design](https://github.com/luffah/Terminus/wiki/GameDesign) : que mettons-nous en place pour "faire avancer"/gratifier le joueur ?
 4. Mise en œuvre du jeu : code et ressources
 
 
