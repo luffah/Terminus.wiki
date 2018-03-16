@@ -1,4 +1,4 @@
-# Règles de constructions des énigmes
+# Jalons de constructions des énigmes
 * L'objectif  : Pourquoi ? Que se passera-t-il si on échoue ?
 * Les ennemis : Qui sont-ils ? Pourquoi bloquent-ils ? Quel est leur lien avec le personnage principal ?
 * Les aidants  : Pourquoi nous viennent-ils en aide ? Pourquoi ne les récupère-t-on qu'au fur et à mesure ? 
