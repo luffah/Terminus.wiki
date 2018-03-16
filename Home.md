@@ -2,14 +2,20 @@
 
 Ce projet est décomposé en trois axes complémentaires, qui demandent des compétences assez variées : 
 1. [Pédagogie](https://github.com/luffah/Terminus/wiki/P%C3%A9dagogie) : que cherchons-nous à faire découvrir au joueur ?
-2. [Scénario](https://github.com/luffah/Terminus/wiki/Home#Scenario) : quel univers ?
+2. [Scénario](https://github.com/luffah/Terminus/wiki/Home#Scenario) : quel univers ? (voir plus bas)
 3. Game Design : que mettons-nous en place pour "faire avancer" le joueur ?
 4. Mise en œuvre du jeu : code et ressources
 
 
 ## Scenario
 Les contributions sont bienvenues.
- 
+
+###### L'univers
+* [les personnages](https://github.com/luffah/Terminus/wiki/Personnages)
+* [les lieux](https://github.com/luffah/Terminus/wiki/Lieux)
+
+
+###### Histoire
 On construit le scénario avec le même type de méthodologie que pour un film.
 
 Chaque étape de réalisation dépend de la précédente :
