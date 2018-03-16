@@ -7,18 +7,22 @@ Cette page réunit les réflexions sur les objectifs pédagogiques du jeu :
 
 Ces objectifs serviront de base au [scénario du jeu](https://github.com/luffah/Terminus/wiki/Scenario), et pour concevoir des [phases tutorielles](https://github.com/luffah/Terminus/wiki/Apprentissage_des_commandes) et des [épreuves](https://github.com/luffah/Terminus/wiki/Enigmes) adaptées.
 
-######  Tâches relatives de la page
-- [x] Création
-- [x] Ajout des idées - ici, tu tutoies
-- [ ] Idées en cours de maturations - ici, tu tutoies
-- [ ] Validation
-
-
+Pour contribuer, voir les [règles d'éditions](https://github.com/luffah/Terminus/wiki/Règles-de-contributions).
+```
+TÂCHES RELATIVES À LA PAGE
+[x] Création
+[x] Ajout des idées - ici, tu tutoies
+[ ] Idées en cours de maturations - ici, tu tutoies
+[ ] Validation
+```
 ### Structuration des objectifs
 On réunit les objectifs par "niveau" pour construire l'avancée de l'utilisateur-utilisatrice.
 
 La règle tacite est que **le conclusion du jeu doit permettre d'atteindre un niveau de base**.
 Les savoirs-faire plus spécifiques font l'objet de quêtes annexes (soit intégrés dans le jeu de base soit en extension).
+
+##### Comment faire que le·la joueur·euse s'habitue aux pratiques telles que le complètement avec la touche Tab ?
+Pour attirer l'attention sur les notions d'historiques et sur les raccourcis claviers les plus utilisés, tu devras peut-être conçevoir de minijeux.
 
 ##### Comment faire un lien avec le monde réel ?
 Pour mettre en pratique les commandes sur un **vrai** système, tu peux : 
