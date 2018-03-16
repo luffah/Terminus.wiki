@@ -26,3 +26,7 @@ Chaque étape de réalisation dépend de la précédente :
 4. [les détails](https://github.com/luffah/Terminus/wiki/4-Treatment) (sur les décors, les relations entre les personnages et leur comportement)
 5. [les dialogues et descriptions citées](https://github.com/luffah/Terminus/wiki/5-ScreenScript)
 6. [le script des détails techniques (images, sons, timing, effets)](https://github.com/luffah/Terminus/wiki/6-ShootingScript)
+
+Pour les histoires annexes, tu pourras faire référence à l'univers existant :
+* en indiquant dans quel lieux / chapitre / actes se déroule l'histoire
+* si elle a lieu, en précisant l'altération de la trame narrative avec les prérequis de cette altération (e.g. la joueuse a défait le compte de l'administrateur (prérequis), elle prend sa place et devient a son tour maléfique aux yeux des autres)
