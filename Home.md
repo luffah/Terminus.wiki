@@ -1,6 +1,6 @@
-# Bienvenue dans le wiki Terminus
+# Bienvenue dans le wiki du jeu Terminus
 
-Ce projet est décomposé en trois axes complémentaires, qui demandent des compétences assez variées : 
+Ce projet est décomposé en trois axes complémentaires; ceux-ci demandent des compétences assez variées : 
 1. [Pédagogie](https://github.com/luffah/Terminus/wiki/P%C3%A9dagogie) : que cherchons-nous à faire découvrir ?
 2. [Scénario](https://github.com/luffah/Terminus/wiki/Home#Scenario) : quel univers ? (voir plus bas)
 3. [Game Design](https://github.com/luffah/Terminus/wiki/GameDesign) : que mettons-nous en place pour "faire avancer"/gratifier la·le joueur·joueuse ?
