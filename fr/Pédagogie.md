@@ -61,38 +61,46 @@ En cas de prérequis à une quête annexe, tu veillera à les indiquer afin de c
 Parmi les objectifs ultérieurs, on peut s'inspirer des commandes notées sur le [Cube Pense-Bête pour Ubuntu](http://www.progeek.fr/cube-pense-bete-pour-distribution-linux/).
 
 ## Concepts à faire découvrir
-* Tout donnée est liée à un fichier
-* La prise en main contrôle du Terminal
-* Structure d'un projet : readme, MakeFile ...
+* Toute donnée est liée à un fichier
+* La prise en main du Terminal et de ses commandes
+    * Utilisation des instructions du Shell : `cd`, `pwd` ,`alias`, `fg`, `for; do; done` , `if; then; else; fi`, `pushd`... bref tout ce que l'on trouve avec l'aide du Shell utilisé (`help` pour `bash`; `man sh` pour `sh`).
+    * Utilisation des programmes présents dans le PATH : `ls`, `man` ou `whatis`, `chmod`, `find`
+    * Utilisation de programmes locaux : `./hello_word.sh`
+* [ optionnel ] Les base de configuration du Shell
+    * Le PATH (listes des répertoires contenant des programmes)
+* [ optionnel ] Structure d'un projet : readme, MakeFile ...
+* [ optionnel++ ] Configuration d'un système, par exemple un Raspberry ...
 
-## Liste des commandes
-| Cmd | Niveau | Intégré | Comm. | ?|
-|:---:|---|---:|---|---|
-| ls | 1 | Oui |   |   |
-| cd | 1 |  Oui |   |   |
-| pwd | 1 | Oui |   |   |
-| mv | 1 |  Oui |   |   |
-| rm | 1 |  Oui |   |   |
-| cat | 1 | Oui  |   |   |
-| grep | 1 | Oui  |   |   |
-| touch | 1 | Oui  |   |   |
-| mkdir | 1 | Oui |   |   |
-| less | 1 |  Oui |   |   |
-| unzip | 2 | Oui  |   |   |
-| exit | 2 | Oui  |   |   |
-| ./ | 1 | Oui |   |   |
-| sudo | 1 | Pas utilisable |   |   |
-| help | 1 | Oui  |   |   |
-| man | 1 | Oui  |   |   |
-| whatis | 2 | non |   |   |
-| history | 1 | non |   |   |
-| fc | 1 | non |   |   |
-| which | 2 | non |   |   |
-| apt-get (ou autres ?) | 2 | non |   |   |
-| passwd | 2 | non |   |   |
-| useradd | 2 | non |   |   |
-| chmod | 2 | non |   |   |
-| pipe | 2 | non |   |   |
-| > < | 2 | non |   |   |
-|   |   |   |   |  |
+
+## Ce qui doit être implémenté par le jeu
+### Commandes
+| Cmd                   | Niveau | Intégré        | Comm. | ?   |
+| :---:                 | ---    | ---:           | ---   | --- |
+| ls                    | 1      | Oui            |       |     |
+| cd                    | 1      | Oui            |       |     |
+| pwd                   | 1      | Oui            |       |     |
+| mv                    | 1      | Oui            |       |     |
+| rm                    | 1      | Oui            |       |     |
+| cat                   | 1      | Oui            |       |     |
+| grep                  | 1      | Oui            |       |     |
+| touch                 | 1      | Oui            |       |     |
+| mkdir                 | 1      | Oui            |       |     |
+| less                  | 1      | Oui            |       |     |
+| unzip                 | 2      | Oui            |       |     |
+| exit                  | 2      | Oui            |       |     |
+| ./                    | 1      | Oui            |       |     |
+| sudo                  | 1      | Pas utilisable |       |     |
+| help                  | 1      | Oui            |       |     |
+| man                   | 1      | Oui            |       |     |
+| whatis                | 2      | non            |       |     |
+| history               | 1      | non            |       |     |
+| fc                    | 1      | non            |       |     |
+| which                 | 2      | non            |       |     |
+| apt-get (ou autres ?) | 2      | non            |       |     |
+| passwd                | 2      | non            |       |     |
+| useradd               | 2      | non            |       |     |
+| chmod                 | 2      | non            |       |     |
+| pipe  `|`             | 2      | non            |       |     |
+| redirections  `<` `>` | 2      | non            |       |     |
+|                       |        |                |       |     |
 

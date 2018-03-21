@@ -1,10 +1,17 @@
-# Personnages principaux
+```
+TÂCHES RELATIVES À LA PAGE
+[x] Création
+[x] Ajout des idées - ici, tu tutoies
+[ ] Idées en cours de maturations - ici, tu tutoies
+[ ] Validation
 
-# Rapports entre les personnages
+A PROPOS DU CONTENU : il s'agit d'une accroche pour "vendre" le jeu, donner envie de jouer.
+[ ] L'univers doit transparaître / monde fantastique
+[ ] Installer l'ambiance, ne pas décrire toutes les étapes
+```
 
-# Les grandes lignes
 Vous incarner un gamin qui entre dans une salle informatique.
-Suite à des actions (destruction d'ordinateur ou appui bouton pour allumer), vous êtes téléporter dans l'univers de la ligne de commande de Terminus.
+Suite à des actions (destruction d'ordinateur ou appui bouton pour allumer), vous êtes téléporté dans l'univers de la ligne de commande de Terminus.
 
 Vous vous réveillé dans un lieu qui vous servira de référence (le point de départ).
 Il faudra apprendre avec différents personnages (Palourde; Poney; Professeur) les bases de cet univers. (tutoriel)

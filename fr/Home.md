@@ -14,6 +14,7 @@ Les contributions sont bienvenues.
 ###### L'univers
 * [les personnages](https://github.com/luffah/Terminus/wiki/Personnages)
 * [les lieux](https://github.com/luffah/Terminus/wiki/Lieux)
+* [les éléments de l'intrigue](https://github.com/luffah/Terminus/wiki/Éléments-de-l-intrigue)
 
 
 ###### Histoire
