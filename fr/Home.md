@@ -6,10 +6,22 @@ Ce projet est décomposé en trois axes complémentaires; ceux-ci demandent des 
 3. [Game Design](https://github.com/luffah/Terminus/wiki/GameDesign) : que mettons-nous en place pour "faire avancer"/gratifier la·le joueur·joueuse ?
 4. Mise en œuvre du jeu : code et ressources
 
+# Contribuer
+Bienvenue à toi.
+
+Si tu lis ça, c'est que tu es une personne pleine de bonnes intentions.
+
+Le projet a besoin de multiples compétences pour  : 
+* Les dialogues et descriptions (parfois il faudra imaginer pour compléter le scénario)
+* Le design et la réalisation des images
+* Le design du son et de la musique
+* Développer le scénario
+* Coder les commandes et outils du jeu #javascript
+* Compléter le script du jeu #javascript
+
+Si tu respectes les [règles de contributions](https://github.com/luffah/Terminus/wiki/R%C3%A8gles-de-contributions), tes propositions seront entendues (et tu atteriras dans la section [remerciements](https://github.com/luffah/Terminus/wiki/Remerciements)).
 
 ## Scenario
-Les contributions sont bienvenues.
-(voir d'abord les [règles de contributions](https://github.com/luffah/Terminus/wiki/R%C3%A8gles-de-contributions))
 
 ###### L'univers
 * [les personnages](https://github.com/luffah/Terminus/wiki/Personnages)
