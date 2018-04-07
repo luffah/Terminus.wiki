@@ -37,7 +37,8 @@ que le nom des fichiers et dossiers sont les principaux argument des commandes.
 On explique l'utilisation possible d'expressions régulières :
 * `a*` pour trouver les dossiers et répertoires  dont le nom commence par `a`
 * `*a` pour trouver les dossiers et répertoires  dont le nom finit par `a`
-* `[]` pour les groupes de caractères).
+* `[]` pour les groupes de caractères
+* `{}` pour les groupes de mots
 
 #### Maitrise
 * `**/` pour accéder à tous les dossiers enfants du répertoire courant
