@@ -50,13 +50,16 @@ En cas de prérequis à une quête annexe, tu veillera à les indiquer afin de c
 ### Niveau 1
 * Système de fichiers
 * Modification des fichiers, dossiers et droits
+* Les bases du shell : ce qui est puissant
 
 ### Niveau 2
 * ? gestion des utilisateurs et groupes ?
 * ? gestion du réseau et interfaces ?
 * ? gestion des disques ?
-* ? paquets et applications ?
-* ? Utilisation PIP hors mode admin ?
+*  Installation de nouveaux paquets et applications
+
+### Niveau 3
+*  Utilisation de PIP (hors mode admin)
 
 Parmi les objectifs ultérieurs, on peut s'inspirer des commandes notées sur le [Cube Pense-Bête pour Ubuntu](http://www.progeek.fr/cube-pense-bete-pour-distribution-linux/).
 
@@ -74,33 +77,49 @@ Parmi les objectifs ultérieurs, on peut s'inspirer des commandes notées sur le
 
 ## Ce qui doit être implémenté par le jeu
 ### Commandes
-| Cmd                   | Niveau | Intégré        | Comm. | ?   |
-| :---:                 | ---    | ---:           | ---   | --- |
-| ls                    | 1      | Oui            |       |     |
-| cd                    | 1      | Oui            |       |     |
-| pwd                   | 1      | Oui            |       |     |
-| mv                    | 1      | Oui            |       |     |
-| rm                    | 1      | Oui            |       |     |
-| cat                   | 1      | Oui            |       |     |
-| grep                  | 1      | Oui            |       |     |
-| touch                 | 1      | Oui            |       |     |
-| mkdir                 | 1      | Oui            |       |     |
-| less                  | 1      | Oui            |       |     |
-| unzip                 | 2      | Oui            |       |     |
-| exit                  | 2      | Oui            |       |     |
-| ./                    | 1      | Oui            |       |     |
-| sudo                  | 1      | Pas utilisable |       |     |
-| help                  | 1      | Oui            |       |     |
-| man                   | 1      | Oui            |       |     |
-| whatis                | 2      | non            |       |     |
-| history               | 1      | non            |       |     |
-| fc                    | 1      | non            |       |     |
-| which                 | 2      | non            |       |     |
-| apt-get (ou autres ?) | 2      | non            |       |     |
-| passwd                | 2      | non            |       |     |
-| useradd               | 2      | non            |       |     |
-| chmod                 | 2      | non            |       |     |
-| pipe  `|`             | 2      | non            |       |     |
-| redirections  `<` `>` | 2      | non            |       |     |
-|                       |        |                |       |     |
 
+| Commandes             | Niveau | Utilisable     | Intégré au jeu | Comm. |
+| :---:                 | ---    | ---:           | ---     | ---   |
+| ls                    | 1      | Oui            |         |       |
+| cd                    | 1      | Oui            |         |       |
+| pwd                   | 1      | Oui            |         |       |
+| mv                    | 1      | Oui            |         |       |
+| rm                    | 1      | Oui            |         |       |
+| cat                   | 1      | Oui            |         |       |
+| grep                  | 1      | Oui            |         |       |
+| touch                 | 1      | Oui            |         |       |
+| mkdir                 | 1      | Oui            |         |       |
+| less                  | 1      | Oui            |         |       |
+| unzip                 | 2      | Oui            |         |       |
+| exit                  | 2      | Oui            |         |       |
+| ./                    | 1      | Oui            |         |       |
+| sudo                  | 1      | Sans effet     |         |       |
+| help                  | 1      | Oui            |         |       |
+| man                   | 1      | Oui            |         |       |
+| whatis                | 2      | Pas encore     |         |       |
+| history               | 1      | Pas encore     |         |       |
+| fc                    | 1      | Pas encore     |         |       |
+| which                 | 2      | Pas encore     |         |       |
+| apt                   | 2      | Pas encore     |         |       |
+| passwd                | 2      | Pas encore     |         |       |
+| useradd               | 2      | Pas encore     |         |       |
+| chmod                 | 2      | Pas encore     |         |       |
+| pipe `\| `            | 2      | Pas encore     |         |       |
+| redirections  `<` `>` | 2      | Pas encore     |         |       |
+|                       |        |                |         |       |
+
+### Facilités du shell
+
+| Concept               | Niveau | Utilisable     | Intégré au jeu | Comm. |
+| :---:                 | ---    | ---:           | ---     | ---   |
+| Fleches               | 1      | Oui            |         |       |
+| *                     | 1      | Oui            |         |       |
+| [ab]                  | 1      | Pas encore,Todo|         |       |
+| {alpha,beta}          | 1      | Pas encore,Todo|         |       |
+| <Tab>                 | 1      | Oui            |         |       |
+| <Ctrl+r>              | 1      | Pas encore     |         |       |
+| <Alt-Backspace>       | 2      | Pas encore     |         |       |
+| <Ctrl+Flèches>        | 2      | Pas encore     |         |       |
+| <Ctrl+a>              | 2      | Pas encore     |         |       |
+| <Ctrl+e>              | 2      | Pas encore     |         |       |
+| <Ctrl+u>              | 2      | Pas encore     |         |       |
