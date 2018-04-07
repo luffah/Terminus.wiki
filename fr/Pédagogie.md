@@ -14,6 +14,8 @@ TÂCHES RELATIVES À LA PAGE
 [x] Ajout des idées - ici, tu tutoies
 [ ] Idées en cours de maturations - ici, tu tutoies
 [ ] Validation
+
+[ ] Mis en oeuvre des commandes 
 ```
 ### Structuration des objectifs
 On réunit les objectifs par "niveau" pour construire l'avancée de l'utilisateur-utilisatrice.
