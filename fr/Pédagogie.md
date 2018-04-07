@@ -84,6 +84,7 @@ Parmi les objectifs ultérieurs, on peut s'inspirer des commandes notées sur le
 | :---:                 | ---    | ---:           | ---     | ---   |
 | ls                    | 1      | Oui            |         |       |
 | cd                    | 1      | Oui            |         |       |
+| popd et pushd         | 3      | Oui            |         | alternative à cd (bash) |
 | pwd                   | 1      | Oui            |         |       |
 | mv                    | 1      | Oui            |         |       |
 | rm                    | 1      | Oui            |         |       |
@@ -98,6 +99,9 @@ Parmi les objectifs ultérieurs, on peut s'inspirer des commandes notées sur le
 | sudo                  | 1      | Sans effet     |         |       |
 | help                  | 1      | Oui            |         |       |
 | man                   | 1      | Oui            |         |       |
+| alias                 | 2      | Non            |         |       |
+| ps                    | 2      | Non            |         | que sera t il affiché ?      |
+| install               | 3      | Non            |         | alternative à touch et à mkdir  |
 | whatis                | 2      | Pas encore     |         |       |
 | history               | 1      | Pas encore     |         |       |
 | fc                    | 1      | Pas encore     |         |       |
@@ -119,7 +123,7 @@ Parmi les objectifs ultérieurs, on peut s'inspirer des commandes notées sur le
 | [ab]                  | 1      | Pas encore,Todo|         |       |
 | {alpha,beta}          | 1      | Pas encore,Todo|         |       |
 | <Tab>                 | 1      | Oui            |         |       |
-| <Ctrl+r>              | 1      | Pas encore     |         |       |
+| <Ctrl+r>  et !!       | 1      | Pas encore     |         |       |
 | <Alt-Backspace>       | 2      | Pas encore     |         |       |
 | <Ctrl+Flèches>        | 2      | Pas encore     |         |       |
 | <Ctrl+a>              | 2      | Pas encore     |         |       |
