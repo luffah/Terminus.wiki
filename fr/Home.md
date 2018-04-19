@@ -1,12 +1,16 @@
-# Bienvenue dans le wiki du jeu Terminus
+<h1 id="bienvenue">
+Bienvenue dans le wiki du jeu Terminus
+</h1>
 
-Ce projet est décomposé en trois axes complémentaires; ceux-ci demandent des compétences assez variées : 
+Ce projet est décomposé en quatre axes complémentaires; ceux-ci demandent des compétences assez variées : 
 1. [Pédagogie](https://github.com/luffah/Terminus/wiki/P%C3%A9dagogie) : que cherchons-nous à faire découvrir ?
 2. Scénario: quel univers ? ([voir plus bas](#scenario))
 3. [Game Design](https://github.com/luffah/Terminus/wiki/GameDesign) : que mettons nous en place pour "faire avancer"/gratifier le·la joueuse·joueur ?
-4. Mise en œuvre du jeu : code et ressources
+4. Mise en œuvre du jeu : code et ressources (dialogues, images et son)
 
-# Contribuer
+<h2 id="contribute">
+ Contribuer
+</h2>
 Bienvenue à toi.
 
 Si tu lis ça, c'est que tu es une personne pleine de bonnes intentions.
@@ -47,3 +51,7 @@ Chaque étape de réalisation dépend de la précédente :
 Pour les histoires annexes, tu pourras faire référence à l'univers existant :
 * en indiquant dans quel lieux / chapitre / actes se déroule l'histoire
 * préciser l'altération de la trame narrative avec ses prérequis -- Par exemple, le·la protagoniste a renversé l'antagoniste (__prérequis__), elle prend sa place et devient a son tour maléfique (__altération__).
+
+
+[ [Retour en haut de la page](#bienvenue) ]
+[ [Contribuer](#contribute) ]
