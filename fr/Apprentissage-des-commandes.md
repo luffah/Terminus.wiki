@@ -11,10 +11,10 @@ Les retours de l'interfaces selon le niveau de maitrises sont :
 
 ( -- voir la discussion sur [framateam](https://framateam.org/terminusjeu))
 
-Toutes les commandes sont listées dans la page [Pédagogie](https://github.com/luffah/Terminus/wiki/Pédagogie.md#Commandes)
+Toutes les commandes sont listées dans la page [Pédagogie](./Pédagogie.md#Commandes)
 
 
-Pour contribuer, voir les [règles d'éditions](https://github.com/luffah/Terminus/wiki/Règles-de-contributions).
+Pour contribuer, voir les [règles d'éditions](./Règles-de-contributions).
 ```
 TÂCHES RELATIVES À LA PAGE
 [x] Création

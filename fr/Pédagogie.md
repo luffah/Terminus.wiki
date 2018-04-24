@@ -5,9 +5,9 @@ Cette page réunit les réflexions sur les objectifs pédagogiques du jeu :
 * à quel rythme ?
 * avec quel niveau de détails ?
 
-Ces objectifs serviront de base au [scénario du jeu](https://github.com/luffah/Terminus/wiki/Scenario), et pour concevoir des [phases tutorielles](https://github.com/luffah/Terminus/wiki/Apprentissage_des_commandes) et des [épreuves](https://github.com/luffah/Terminus/wiki/Enigmes) adaptées.
+Ces objectifs serviront de base au [scénario du jeu](./Scenario), et pour concevoir des [phases tutorielles](./Apprentissage_des_commandes) et des [épreuves](./Enigmes) adaptées.
 
-Pour contribuer, voir les [règles d'éditions](https://github.com/luffah/Terminus/wiki/Règles-de-contributions).
+Pour contribuer, voir les [règles d'éditions](./Règles-de-contributions).
 ```
 TÂCHES RELATIVES À LA PAGE
 [x] Création

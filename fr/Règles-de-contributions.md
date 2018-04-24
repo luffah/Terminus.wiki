@@ -77,32 +77,32 @@ Voici l'état (_avril 2018_) des grandes catégories de choses à faire.
 
 | Élément | Catégorie | Dépend de | Moyen de partage | État global |
 |:--|:--|:--|:--|:--|
-| [Pédagogie](https://github.com/luffah/Terminus/wiki/Pédagogie) |  Pédagogie || [wiki](https://github.com/luffah/Terminus/wiki/Pédagogie),  [framateam](https://framateam.org/terminusjeu)| en cours, besoin avis d'utilisateurs |
-| [Étapes d'apprentissage](https://github.com/luffah/Terminus/wiki/Apprentissage-des-commandes) | Pédagogie | Pédagogie | [wiki](https://github.com/luffah/Terminus/wiki/Apprentissage-des-commandes),  [framateam](https://framateam.org/terminusjeu)| en cours, besoin de compétences de formation/animation |
+| [Pédagogie](./Pédagogie) |  Pédagogie || [wiki](./Pédagogie),  [framateam](https://framateam.org/terminusjeu)| en cours, besoin avis d'utilisateurs |
+| [Étapes d'apprentissage](./Apprentissage-des-commandes) | Pédagogie | Pédagogie | [wiki](./Apprentissage-des-commandes),  [framateam](https://framateam.org/terminusjeu)| en cours, besoin de compétences de formation/animation |
 
 ###### Construction de l'univers
 | Élément | Catégorie | Dépend de | Moyen de partage | État global |
 |:--|:--|:--|:--|:--|
-| [Personnages](https://github.com/luffah/Terminus/wiki/Personnages) | Univers | Pédagogie, Étapes d'apprentissage,  Trame narrative | [wiki](https://github.com/luffah/Terminus/wiki/Personnages),  [framateam](https://framateam.org/terminusjeu)| à revoir |
-| [Lieux](https://github.com/luffah/Terminus/wiki/Lieux) | Univers | Pédagogie, Étapes d'apprentissage | [wiki](https://github.com/luffah/Terminus/wiki/Lieux), [framateam](https://framateam.org/terminusjeu)| à revoir |
-| [Éléments de l'intrigue](https://github.com/luffah/Terminus/wiki/Éléments-de-l-intrigue) | Univers | Pédagogie, Étapes d'apprentissage | [wiki](https://github.com/luffah/Terminus/wiki/Éléments-de-l-intrigue), [framateam](https://framateam.org/terminusjeu)| en cours |
+| [Personnages](./Personnages) | Univers | Pédagogie, Étapes d'apprentissage,  Trame narrative | [wiki](./Personnages),  [framateam](https://framateam.org/terminusjeu)| à revoir |
+| [Lieux](./Lieux) | Univers | Pédagogie, Étapes d'apprentissage | [wiki](./Lieux), [framateam](https://framateam.org/terminusjeu)| à revoir |
+| [Éléments de l'intrigue](./Éléments-de-l-intrigue) | Univers | Pédagogie, Étapes d'apprentissage | [wiki](./Éléments-de-l-intrigue), [framateam](https://framateam.org/terminusjeu)| en cours |
 
 
 ###### Scénario
 | Élément | Catégorie | Dépend de | Moyen de partage | État global |
 |:--|:--|:--|:--|:--|
-| [Trame narrative](https://github.com/luffah/Terminus/wiki/1-StoryLine) | Scénario | Pédagogie | [wiki](https://github.com/luffah/Terminus/wiki/1-StoryLine), [framateam](https://framateam.org/terminusjeu)| en voie de finalisation, avis extérieurs bienvenus |
-| [Synopsis](https://github.com/luffah/Terminus/wiki/2-Synopsis) | Scénario, Présentation au public | Trame narrative, Personnages, Lieux, Éléments de l'intrigue | [wiki](https://github.com/luffah/Terminus/wiki/2-Synopsis), [framateam](https://framateam.org/terminusjeu) | à revoir |
-| [Résumé de chaque actes](https://github.com/luffah/Terminus/wiki/3-StepOutline) | Scénario| Univers, Trame narrative  | [wiki](https://github.com/luffah/Terminus/wiki/3-StepOutline), [framateam](https://framateam.org/terminusjeu)| pas commencé |
-| [Détails sur les actes](https://github.com/luffah/Terminus/wiki/4-Treatment) | Scénario | Univers, Trame narrative, Résumé des actes | [wiki](https://github.com/luffah/Terminus/wiki/4-Treatment), [framateam](https://framateam.org/terminusjeu)| pas commencé |
-| [Dialogues et descriptions](https://github.com/luffah/Terminus/wiki/5-ScreenScript) | Scénario | Univers, Trame narrative, Design linguistique, Résumé des actes, Détails sur les actes | [wiki](https://github.com/luffah/Terminus/wiki/5-ScreenScript), [framateam](https://framateam.org/terminusjeu)| pas commencé |
-| [Détails techniques](https://github.com/luffah/Terminus/wiki/6-ShootingScript) | Scénario, Mise en scène | Univers, Résumé des actes, Détails sur les actes, Dialogues et Descriptions  | [wiki](https://github.com/luffah/Terminus/wiki/6-ShootingScript), [framateam](https://framateam.org/terminusjeu)| pas commencé |
+| [Trame narrative](./1-StoryLine) | Scénario | Pédagogie | [wiki](./1-StoryLine), [framateam](https://framateam.org/terminusjeu)| en voie de finalisation, avis extérieurs bienvenus |
+| [Synopsis](./2-Synopsis) | Scénario, Présentation au public | Trame narrative, Personnages, Lieux, Éléments de l'intrigue | [wiki](./2-Synopsis), [framateam](https://framateam.org/terminusjeu) | à revoir |
+| [Résumé de chaque actes](./3-StepOutline) | Scénario| Univers, Trame narrative  | [wiki](./3-StepOutline), [framateam](https://framateam.org/terminusjeu)| pas commencé |
+| [Détails sur les actes](./4-Treatment) | Scénario | Univers, Trame narrative, Résumé des actes | [wiki](./4-Treatment), [framateam](https://framateam.org/terminusjeu)| pas commencé |
+| [Dialogues et descriptions](./5-ScreenScript) | Scénario | Univers, Trame narrative, Design linguistique, Résumé des actes, Détails sur les actes | [wiki](./5-ScreenScript), [framateam](https://framateam.org/terminusjeu)| pas commencé |
+| [Détails techniques](./6-ShootingScript) | Scénario, Mise en scène | Univers, Résumé des actes, Détails sur les actes, Dialogues et Descriptions  | [wiki](./6-ShootingScript), [framateam](https://framateam.org/terminusjeu)| pas commencé |
 
 ###### Game design / expérience de jeu
 | Élément | Catégorie | Dépend de | Moyen de partage |  État global |
 |:--|:--|:--|:--|:--|
-| [Game Design](https://github.com/luffah/Terminus/wiki/GameDesign) | Expérience de jeu | Étapes d'apprentissage, Pédagogie, Énigmes | HIG ?, [wiki](https://github.com/luffah/Terminus/wiki/GameDesign), [framateam](https://framateam.org/terminusjeu)| en cours, besoin d'idée pour les touches spéciales du claviers |
-| [Énigmes](https://github.com/luffah/Terminus/wiki/Énigmes) | Expérience de jeu | Pédagogie, Étapes d'apprentissages, Game design | [wiki](https://github.com/luffah/Terminus/wiki/Énigmes), [framateam](https://framateam.org/terminusjeu)| à continuer |
+| [Game Design](./GameDesign) | Expérience de jeu | Étapes d'apprentissage, Pédagogie, Énigmes | HIG ?, [wiki](./GameDesign), [framateam](https://framateam.org/terminusjeu)| en cours, besoin d'idée pour les touches spéciales du claviers |
+| [Énigmes](./Énigmes) | Expérience de jeu | Pédagogie, Étapes d'apprentissages, Game design | [wiki](./Énigmes), [framateam](https://framateam.org/terminusjeu)| à continuer |
 
 ###### Esthétique
 | Élément | Catégorie | Dépend de | Moyen de partage | État global |
@@ -114,10 +114,10 @@ Voici l'état (_avril 2018_) des grandes catégories de choses à faire.
 ###### Développement / intégration
 | Élément | Catégorie | Dépend de | Moyen de partage | État global |
 |:--|:--|:--|:--|:--|
-| Moteur du jeu | Dev. | Détails techniques | [Git](https://github.com/luffah/Terminus/), [framateam](https://framateam.org/terminusjeu)| figé |
-| Commandes | Dev. | Détails techniques, Pédagogie, Étapes d'apprentissage | [Git](https://github.com/luffah/Terminus/),  [framateam](https://framateam.org/terminusjeu)| nouvelles commandes à mettre en œuvre |
-| Script du Jeu | Intégration | Pédagogie, Game Design, Énigmes, Scénario, Dialogues, Design*  | [Git](https://github.com/luffah/Terminus/),  [framateam](https://framateam.org/terminusjeu)| figé |
-| Intégration Design | Intégration | Design*  | [Git](https://github.com/luffah/Terminus/),  [framateam](https://framateam.org/terminusjeu)| figé |
+| Moteur du jeu | Dev. | Détails techniques | [Git](../), [framateam](https://framateam.org/terminusjeu)| figé |
+| Commandes | Dev. | Détails techniques, Pédagogie, Étapes d'apprentissage | [Git](../),  [framateam](https://framateam.org/terminusjeu)| nouvelles commandes à mettre en œuvre |
+| Script du Jeu | Intégration | Pédagogie, Game Design, Énigmes, Scénario, Dialogues, Design*  | [Git](../),  [framateam](https://framateam.org/terminusjeu)| figé |
+| Intégration Design | Intégration | Design*  | [Git](../),  [framateam](https://framateam.org/terminusjeu)| figé |
 
 ###### Rendu
 | Élément | Catégorie | Dépend de | Moyen de partage | État global |

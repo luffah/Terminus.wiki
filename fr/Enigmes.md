@@ -7,4 +7,4 @@
 ## Contenu pédagogique
 Chaque énigme ou étape pourra viser à apprendre un des objectifs pédagogique (commande, concept). 
 
-Pour prévoir une nouvelle énigme, on peut donc se baser sur la page [https://github.com/luffah/Terminus/wiki/P%C3%A9dagogie](Pédagogie).
+Pour prévoir une nouvelle énigme, on peut donc se baser sur la page [./P%C3%A9dagogie](Pédagogie).
