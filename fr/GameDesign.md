@@ -32,7 +32,6 @@ C'est là que l'histoire intervient : l'histoire fait le lien entre des tâches 
 Cependant pour être curieuse sur un sujet, il faut en savoir assez pour se poser la question et ne pas déjà avoir la réponse.
 
 
-
 L'importance de toute les compétences dans le succès d'un jeu
 =============================================================
 Le principe même d'un jeu est de permettre d'explorer des solutions autres qu'une suite d'actions linéaires définies comme correctes. Le jeu doit rester intéressant (et interactif) si la joueuse se trompe.<br>
@@ -88,8 +87,15 @@ Chaque interaction (élément) du jeu répond aux questions suivantes de manièr
     - quel modification de l'environnement ?
     - peut on découvrir de nouvelles choses ?
     - {en sautant sur un bloc, on peut accéder à des choses nouvelles chose; en tapant sur le bloc (aléatoire) on peut trouver des bonus qui transforme les propriétés du jeu}
- 
 
+
+Inclassable : ce qui déplait dans les Jeux Vidéos
+=================================================
+* lenteur d'un Game Over répétitif
+* lenteur écran de chargement
+* action mal calibré (saut pour les jeux de plateforme)
+* mort sans avertissement
+* pour un jeu à univers verrouillé, méconnaissance de l'objectif
 
 Idées de mini-jeux
 ==================
