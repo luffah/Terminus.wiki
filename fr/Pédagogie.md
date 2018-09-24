@@ -111,7 +111,8 @@ Parmi les objectifs ultérieurs, on peut s'inspirer des commandes notées sur le
 | useradd               | 2      | Pas encore     |         |       |
 | chmod                 | 2      | Pas encore     |         |       |
 | pipe `\| `            | 2      | Pas encore     |         |       |
-| redirections  `<` `>` | 2      | Pas encore     |         |       |
+| redirection  `>` `>>` | 2      | Pas encore     |         |       |
+| redirection  `<` | 2      | Pas encore     |         |       |
 |                       |        |                |         |       |
 
 ### Facilités du shell
