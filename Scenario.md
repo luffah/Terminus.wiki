@@ -5,6 +5,8 @@ TÂCHES RELATIVES À LA PAGE
 [ ] Idées en cours de maturations - ici, tu tutoies
 [ ] Validation
 ```
+Cette page contient toutes les informations concernant le déroulement du jeu.
+
 <details>
 <summary>(Description de la méthode)</summary>
 # Description du scénario avec des outils de construction d'histoire
@@ -19,7 +21,6 @@ Dans sa quête, le SUJET reçoit l'aide d'ADJUVANTS et doit combattre les OPPOSA
 
 Ensuite, on complexifie l'histoire pour enlever le côté manichéen.
 </details>
-
 
 
 
@@ -99,6 +100,18 @@ Il y a plusieurs fins possibles :
 * Entraide : Si le joueur a aidé tous les personnages, on découvre la vrai fin : à la destruction des ordinateurs la mémoire a été corrompu et le système tout entier est resté figé à cet instant. Sure ne peut pas être ramené, puisque ce n'était pas Sure qu'on incarnait mais le script laisser par Sure pour effacer les données compromettantes.
 * Opportuniste : Si le joueur n'a pas aider les personnages qui ne servent à sa quête, on voit le protagoniste sortir de l'ordinateur. L'administratrice l'attend, on découvre alors après des test ADN le lien de parenté des protagonistes. L'administratrice lui indique que Sure vient juste de découvrir son pouvoir, et l'invite à être son allié. Selon la réponse donnée, soit elle répond seulement "Ok, bien" et Sure retourne se connecter sur un ordinateur, soit elle lui coupe la main avec un sabre laser et la laisse tomber dans une trappe : "Alors, retourne te perdre dans les étoiles.".
 * Fin prématurée : Utilisation de la commandes 'sudo exit'; qui va directement à la fin Chaotique.
+
+# Énigmes
+<details>
+<summary>Jalons de constructions des énigmes</summary>
+*  L'objectif : Pourquoi ? Que se passera-t-il si on échoue ?
+*  Les ennemis : Qui sont-ils ? Pourquoi bloquent-ils ? Quel est leur lien avec le personnage principal ?
+*  Les aidants : Pourquoi nous viennent-ils en aide ? Pourquoi ne les récupère-t-on qu'au fur et à mesure ?
+*  L'exploration : Pourquoi on se déplace ?
+
+Pour prévoir une nouvelle énigme, on peut se baser sur la page [Qu'est-ce qu'on fait découvrir ?](./Pédagogie).
+</details>
+
 
 # Résumé linéaire
 (export Vous = la joueuse/joueur)
