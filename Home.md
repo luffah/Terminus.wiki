@@ -1,6 +1,5 @@
-<h1 id="bienvenue">
-Bienvenue dans le wiki du jeu Terminus
-</h1>
+(Bienvenue)
+***
 
 Terminus est un jeu à la croisée des genres aventure textuelle, _visual novel_, et découverte de la ligne de commande GNU/Linux. 
 
