@@ -1,7 +1,7 @@
 #### Scénario
 
 [Synopsis](./Synopsis)<br>
-[Trame et déroulement](./Scenar)<br>
+[Trame et déroulement](./Scenario)<br>
 [Détails sur les actes pour mise en œuvre](./Treatment)<br>
 
 ##### L'univers
