@@ -3,10 +3,17 @@
 
 Terminus est un jeu à la croisée des genres aventure textuelle, _visual novel_, et découverte de la ligne de commande GNU/Linux. 
 
-Ce projet est décomposé en quatre axes complémentaires; ceux-ci demandent des compétences assez variées : 
+Ce wiki est destinée à la conception du jeu, il s'agit donc d'une zone _spoiler alert_.
+
+Si vous préferez découvrir une histoire fraiche (sans à priori sur ce qu'il va se passer), je vous souhaites une bonne journée et beaucoup de patience.
+
+***
+
+
+Le projet est décomposé en quatre axes complémentaires; ceux-ci demandent des compétences assez variées : 
 * [Pédagogie](./P%C3%A9dagogie) : que cherchons-nous à faire découvrir ?
 * [Game Design](./GameDesign) : que mettons nous en place pour "faire avancer"/gratifier le·la joueuse·joueur ?
-* Scénario: comment se déroule l'histoire ? ([voir plus bas](#scenario))
+* Scénario: comment se déroule l'histoire ?
     * L'univers
         * [les personnages](./Personnages)
         * [les lieux](./Lieux)
