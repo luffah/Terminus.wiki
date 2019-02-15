@@ -1,14 +1,8 @@
 #### Scénario
 
-[Résumé/Synopsis](./2-Synopsis)<br>
-[Trame](./1-StoryLine)<br>
-
-##### Histoire Principale
-
-[Résumé de chaque actes](./3-StepOutline)<br>
-[Détails sur les actes](./4-Treatment)<br>
-[Dialogues et descriptions](./5-ScreenScript)<br>
-[Détails techniques](./6-ShootingScript)<br>
+[Synopsis](./Synopsis)<br>
+[Trame et déroulement](./Scenar)<br>
+[Détails sur les actes pour mise en œuvre](./Treatment)<br>
 
 ##### L'univers
 
