@@ -53,7 +53,7 @@ Une partie des personnes pensent que c'est un·e utilisateur·trice car aucun dr
 ### Mandi
 * Univers : "Système" et "Réalité"
 * Origine du nom ? (anagramme de 'Admin')
-* Qui c'est ? « méchant·e » administrateur·trice système de la salle informatique de l'école;
+* Qui c'est ? « méchant·e » administrateur·trice système de la salle informatique; aussi nommé·e "Magus"
 * Motivations ? Protéger son parc informatique; se débarrasser des personnes gênantes
 * Ses points faibles ? Procédures; doit rendre des comptes au chef d'établissement
 * Avec quoi ? Son mode d'action ? Emprisonnement et suppression
@@ -140,6 +140,6 @@ Vous commencez par chercher "actils" (pour voir les chemins et objets interdit a
 ## L'énigme des disparitions
 TODO
 
-## La quête pour rencontrer Magus
+## La quête pour rencontrer Mandi (surnommé Magus)
 TODO
 
