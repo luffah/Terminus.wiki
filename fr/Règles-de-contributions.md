@@ -1,67 +1,38 @@
 Avant d'éditer le wiki et/ou de participer à la mise en œuvre du jeu, tu dois accepter les principes suivant.
 
 # Faire partie de l'équipe
-Une équipe, c'est une collection de personnes qui travaillent ensemble sur un même projet.
+Pour faire partie de l'équipe il suffit de s'inscrire sur [Framateam](https://framateam.org/terminusjeu).
 
-Chacune de ces personnes, aussi bienveillante quelle soit, a un égo, une sensibilité propre, un quota d'heures de sommeil et une motivation plus ou moins solide.
-
-### Apporter des idées
-Les nouvelles idées doivent être compatibles avec les principes de cette page.
-
-### Modifier les idées existantes
-Les raisons valables qui t'auront poussé à détruire en partie le travail d'autrui devront être expliquées.
-
-En cas de doute, viens discuter sur [Framateam](https://framateam.org/terminusjeu).
+Quand tu participe, tu dois être conscient des points suivants:
+* Chacune des personnes, aussi bienveillante quelle soit, a un égo, une sensibilité propre, un quota d'heures de sommeil et une motivation plus ou moins solide.
+* Les nouvelles idées doivent être compatibles avec les principes de cette page.
+* Hésiter à discuter de modifications, soit reporte la discussion pour à tard (au pire à jamais), soit fait perdre le temps aux personnes qui on eu la même idée. 
 
 ## (Dés)engagement social
 
 Un esprit non violent et inclusif :
 * Genre et apparence neutre de l'avatar;
-* Contre violence orthographique : Féminisation des textes;
+* Contre violence orthographique : Féminisation des textes (réflection permanente sur la forme à employer);
 * Capitalisme en option : le concept d'argent est présent dans le jeu, mais il peut facilement être contourné;
 * Tous être vivant est une personne qui mérite considération.
-
-*Tout élément à raisonnement  raciste, sexiste, genriste, validiste ou encore spéciste sera, de manière autoritaire, écarté de ce projet.*
 
 ### Accessibilité
 
 Le jeu doit être utilisable par des personnes malvoyantes disposant d’un lecteur d’écran.
 
-Les mini jeux et les énigmes ne peuvent donc pas s'appuyer sur des éléments visuels, ou, au cas échéant, proposer une alternative à leur résolution.
-
-## Règles d'éditions
-
-* Tu évitera le "on", et les formes conditionnelles du subjectif.
+## Notes d'éditions
 * Pour ce qui est des points à discuter :
     * Mettre`(point à discuter -- )` avant le paragraphe
     * Mettre `( -- voir la discussion sur [framateam](https://framateam.org/terminusjeu))` après le paragraphe
     * Évoquer le sujet sur [framateam](https://framateam.org/terminusjeu)
 * Losque les formes de féminisation _joueur·euse_ s'avère impraticable, tu peux utiliser par défaut le féminin _joueuse_ (suite à différentes polémique autour du jeu Khaganat). Il s'agit de refuser le phénomène d'appropriation de l'informatique par le genre masculin depuis les années 1980.
-* KISS : Rester concis. Essayer de ne pas se répéter.
-
-### Les entêtes de pages
-Pour chaque page en cours d'édition, on a une entête :
-```
-TÂCHES RELATIVES À LA PAGE
-[x] Création
-[x] Ajout des idées - ici, tu tutoies
-[ ] Idées en cours de maturations - ici, tu tutoies
-[ ] Validation
-```
-Lorsque les tâches ne sont pas validées par `[x]`, leur sens est :
-* "Création" -> la page est en cours de première édition; attendre avant d'y mettre des idées
-* "Ajout des idées" -> la structure de la page est à peu près définie, il est possible de l'éditer
-* "Idées en cours de maturations" -> corrections des fautes, discussion des idées
-* "Validation" -> c'est l'étape de la dernière relecture avant de figer collectivement la page par une discussion sur [framateam](https://framateam.org/terminusjeu)
 
 ### À propos des pull-requests
-Chaque pull-request est, ou, doit être :
+Chaque pull-request est :
 * mise en attente jusqu'à ce que sa compatibilité avec le contenu du Wiki soit vérifiée 
 * non destructrice, c'est à dire, qu'elle ne détruit ou modifie aucune autre partie que celle qui concerne le sujet
 * imparfaite mais corrige une incompatibilité entre les points cités dans le wiki et l'état actuel du jeu
 
-
-Bon, alors et comment contribuer, concrètement ?
 
 <h2 id="project-map">
 Par où commencer ?
@@ -71,56 +42,52 @@ Si tu as un compte sur cette plateforme Git, tu peux éditer le Wiki ou ajouter 
 
 Sinon, il est toujours possible d'en discuter sur [framateam](https://framateam.org/terminusjeu).
 
-Voici l'état (_avril 2018_) des grandes catégories de choses à faire.
+Voici l'état actuel (_février 2019_) .
 
 ###### Aspect pédagogique
 
-| Élément | Catégorie | Dépend de | Moyen de partage | État global |
-|:--|:--|:--|:--|:--|
-| [Pédagogie](./Pédagogie) |  Pédagogie || [wiki](./Pédagogie),  [framateam](https://framateam.org/terminusjeu)| en cours, besoin avis d'utilisateurs |
-| [Étapes d'apprentissage](./Apprentissage-des-commandes) | Pédagogie | Pédagogie | [wiki](./Apprentissage-des-commandes),  [framateam](https://framateam.org/terminusjeu)| en cours, besoin de compétences de formation/animation |
+| Élément | Moyen de partage | État global |
+|:--|:--|:--|
+| [Pédagogie](./Pédagogie) | [wiki](./Pédagogie),  [framateam](https://framateam.org/terminusjeu)| en cours, besoin avis d'utilisateurs |
+| [Étapes d'apprentissage](./Apprentissage-des-commandes) | [wiki](./Apprentissage-des-commandes),  [framateam](https://framateam.org/terminusjeu)| en cours, besoin de compétences de formation/animation |
 
 ###### Construction de l'univers
-| Élément | Catégorie | Dépend de | Moyen de partage | État global |
-|:--|:--|:--|:--|:--|
-| [Personnages](./Personnages) | Univers | Pédagogie, Étapes d'apprentissage,  Trame narrative | [wiki](./Personnages),  [framateam](https://framateam.org/terminusjeu)| à revoir |
-| [Lieux](./Lieux) | Univers | Pédagogie, Étapes d'apprentissage | [wiki](./Lieux), [framateam](https://framateam.org/terminusjeu)| à revoir |
-| [Éléments de l'intrigue](./Éléments-de-l-intrigue) | Univers | Pédagogie, Étapes d'apprentissage | [wiki](./Éléments-de-l-intrigue), [framateam](https://framateam.org/terminusjeu)| en cours |
+| Élément |  Moyen de partage | État global |
+|:--|:--|:--|
+| [Personnages](./Personnages) |  [wiki](./Personnages),  [framateam](https://framateam.org/terminusjeu)| à revoir |
+| [Lieux](./Lieux) | [wiki](./Lieux), [framateam](https://framateam.org/terminusjeu)| à revoir |
+| [Éléments de l'intrigue](./Éléments-de-l-intrigue) | [wiki](./Éléments-de-l-intrigue), [framateam](https://framateam.org/terminusjeu)| en cours |
 
 
 ###### Scénario
-| Élément | Catégorie | Dépend de | Moyen de partage | État global |
-|:--|:--|:--|:--|:--|
-| [Trame narrative](./1-StoryLine) | Scénario | Pédagogie | [wiki](./1-StoryLine), [framateam](https://framateam.org/terminusjeu)| en voie de finalisation, avis extérieurs bienvenus |
-| [Synopsis](./2-Synopsis) | Scénario, Présentation au public | Trame narrative, Personnages, Lieux, Éléments de l'intrigue | [wiki](./2-Synopsis), [framateam](https://framateam.org/terminusjeu) | à revoir |
-| [Résumé de chaque actes](./3-StepOutline) | Scénario| Univers, Trame narrative  | [wiki](./3-StepOutline), [framateam](https://framateam.org/terminusjeu)| pas commencé |
-| [Détails sur les actes](./4-Treatment) | Scénario | Univers, Trame narrative, Résumé des actes | [wiki](./4-Treatment), [framateam](https://framateam.org/terminusjeu)| pas commencé |
-| [Dialogues et descriptions](./5-ScreenScript) | Scénario | Univers, Trame narrative, Design linguistique, Résumé des actes, Détails sur les actes | [wiki](./5-ScreenScript), [framateam](https://framateam.org/terminusjeu)| pas commencé |
-| [Détails techniques](./6-ShootingScript) | Scénario, Mise en scène | Univers, Résumé des actes, Détails sur les actes, Dialogues et Descriptions  | [wiki](./6-ShootingScript), [framateam](https://framateam.org/terminusjeu)| pas commencé |
+| Élément| Moyen de partage | État global |
+|:--|:--|:--|
+| [Scénario](./Scenario) | [wiki](./Scenario), [framateam](https://framateam.org/terminusjeu)| en voie de finalisation, avis extérieurs bienvenus |
+| [Synopsis](./Synopsis) | [wiki](./Synopsis), [framateam](https://framateam.org/terminusjeu) | à revoir |
+| [Détails de mise en œuvre](./Treatment) |[wiki](./Treatment), [framateam](https://framateam.org/terminusjeu)| le besoin ne s'est pas encore prononcé |
 
 ###### Game design / expérience de jeu
-| Élément | Catégorie | Dépend de | Moyen de partage |  État global |
-|:--|:--|:--|:--|:--|
-| [Game Design](./GameDesign) | Expérience de jeu | Étapes d'apprentissage, Pédagogie, Énigmes | HIG ?, [wiki](./GameDesign), [framateam](https://framateam.org/terminusjeu)| en cours, besoin d'idée pour les touches spéciales du claviers |
-| [Énigmes](./Énigmes) | Expérience de jeu | Pédagogie, Étapes d'apprentissages, Game design | [wiki](./Énigmes), [framateam](https://framateam.org/terminusjeu)| à continuer |
+| Élément | Moyen de partage |  État global |
+|:--|:--|:--|
+| [Game Design](./GameDesign) | HIG ?, [wiki](./GameDesign), [framateam](https://framateam.org/terminusjeu)| en cours, besoin d'idée pour les touches spéciales du claviers |
 
 ###### Esthétique
-| Élément | Catégorie | Dépend de | Moyen de partage | État global |
-|:--|:--|:--|:--|:--|
-| Design Audio | Rendu | Étapes d'apprentissage, Pédagogie, Détails techniques, Dialogue et descriptions, Lieux, Personnages, Intrique |  [framateam](https://framateam.org/terminusjeu)| à revoir |
-| Design Graphique | Rendu | Étapes d'apprentissage, Pédagogie, Détails techniques, Lieux, Personnages, Intrique | HIG ?, [framateam](https://framateam.org/terminusjeu)| à revoir |
-| Design Linguistique | Rendu | Étapes d'apprentissage, Pédagogie, Détails techniques, Lieux, Personnages, Intrique, Univers | HIG ?, [framateam](https://framateam.org/terminusjeu)| à revoir |
+| Élément | Moyen de partage | État global |
+|:--|:--|:--|
+| Design Audio | [framateam](https://framateam.org/terminusjeu)| à revoir |
+| Design Graphique | HIG ?, [framateam](https://framateam.org/terminusjeu)| à revoir |
+| Design Linguistique | HIG ?, [framateam](https://framateam.org/terminusjeu)| à revoir |
 
 ###### Développement / intégration
-| Élément | Catégorie | Dépend de | Moyen de partage | État global |
-|:--|:--|:--|:--|:--|
-| Moteur du jeu | Dev. | Détails techniques | [Git](../), [framateam](https://framateam.org/terminusjeu)| figé |
-| Commandes | Dev. | Détails techniques, Pédagogie, Étapes d'apprentissage | [Git](../),  [framateam](https://framateam.org/terminusjeu)| nouvelles commandes à mettre en œuvre |
-| Script du Jeu | Intégration | Pédagogie, Game Design, Énigmes, Scénario, Dialogues, Design*  | [Git](../),  [framateam](https://framateam.org/terminusjeu)| figé |
-| Intégration Design | Intégration | Design*  | [Git](../),  [framateam](https://framateam.org/terminusjeu)| figé |
+| Élément | Moyen de partage | État global |
+|:--|:--|:--|
+| Moteur du jeu | [Git](../), [framateam](https://framateam.org/terminusjeu)| en cours de révision |
+| Commandes | [Git](../),  [framateam](https://framateam.org/terminusjeu)| nouvelles commandes à mettre en œuvre |
+| Script du Jeu | [Git](../),  [framateam](https://framateam.org/terminusjeu)| figé |
+| Intégration Design | [Git](../),  [framateam](https://framateam.org/terminusjeu)| figé |
 
 ###### Rendu
-| Élément | Catégorie | Dépend de | Moyen de partage | État global |
-|:--|:--|:--|:--|:--|
-| Test / UX  | Rendu | Tout |  [framateam](https://framateam.org/terminusjeu)| toujours ouvert |
-| Coordination | Rendu | Test / UX, Univers, Pédagogie, Expérience de jeu, Scénario, Détails techniques, Lieux, Personnages, Intrique |  [framateam](https://framateam.org/terminusjeu)| besoin constant |
+| Élément | Moyen de partage | État global |
+|:--|:--|:--|
+| Test / UX  |  [framateam](https://framateam.org/terminusjeu)| toujours ouvert |
+| Coordination entre tous |  [framateam](https://framateam.org/terminusjeu)| besoin constant |
