@@ -20,6 +20,9 @@ Dans sa quête, le SUJET reçoit l'aide d'ADJUVANTS et doit combattre les OPPOSA
 Ensuite, on complexifie l'histoire pour enlever le côté manichéen.
 </details>
 
+
+
+
 # Idée concrète (Story Line)
 Sure, une jeune personne, se retrouve piégée dans un univers virtuel et fantaisiste après avoir approché de trop près les ordinateurs de la salle informatique de l'école.
 Sans moyen de parler, sans mains, sans jambes, elle devra apprendre à vivre dans ce nouveau monde avant de prétendre pouvoir rejoindre la réalité.
@@ -106,3 +109,58 @@ Il y a plusieurs fins possibles :
 * Entraide : Si le joueur a aidé tous les personnages, on découvre la vrai fin : à la destruction des ordinateurs la mémoire a été corrompu et le système tout entier est resté figé à cet instant. Sure ne peut pas être ramené, puisque ce n'était pas Sure qu'on incarnait mais le script laisser par Sure pour effacer les données compromettantes.
 * Opportuniste : Si le joueur n'a pas aider les personnages qui ne servent à sa quête, on voit le protagoniste sortir de l'ordinateur. L'administratrice l'attend, on découvre alors après des test ADN le lien de parenté des protagonistes. L'administratrice lui indique que Sure vient juste de découvrir son pouvoir, et l'invite à être son allié. Selon la réponse donnée, soit elle répond seulement "Ok, bien" et Sure retourne se connecter sur un ordinateur, soit elle lui coupe la main avec un sabre laser et la laisse tomber dans une trappe : "Alors, retourne te perdre dans les étoiles.".
 * Fin prématurée : Utilisation de la commandes 'sudo exit'; qui va directement à la fin Chaotique.
+
+# Résumé linéaire
+```
+TÂCHES RELATIVES À LA PAGE
+[x] Création
+[x] Ajout des idées - ici, tu tutoies
+[ ] Idées en cours de maturations - ici, tu tutoies
+[ ] Validation
+
+A PROPOS DU CONTENU : il s'agit d'une accroche pour "vendre" le jeu, donner envie de jouer.
+[ ] L'univers doit transparaître / monde fantastique
+[ ] Installer l'ambiance, ne pas décrire toutes les étapes
+```
+(export Vous = la joueuse/joueur)
+
+## Point de départ
+Vous qui êtes vous ? aucune information.
+
+Un enfant humain vous raconte son aventure dans l'univers de la ligne de commande.
+
+Cela commence évidemment par son arrivée dans une salle informatique.
+L'enfant se pose devant l'écran, et là plus rien.
+Écran vide.
+
+## Phase initiatique
+Vous vous réveillez dans un lieu vide qui vous servira de référence (le point de départ).
+
+Pour retourner dans le monde normal, il faudra apprendre. 
+
+Il faudra apprendre en allant à la rencontre de différents personnages (Poney et Prof) les bases de cet univers.
+Vos premiers efforts sont impromptumment récommpensés par un Vieil Homme qui vous donne quelques indices sure votre quête et un manuscrit magique fournissant de l'aide sur tout type d'action qu'il vous est possible de réaliser. 
+
+Ensuite, vous franchirez un portail que vous avait indiqué le Vieil Homme.
+Vous voilà dans le village de Terminus en pleine crise d'angoisse,
+un funeste personnage nommé Magus fait reigner la terreur sur le monde et s'en est déjà pris à des villages avoisinant.
+
+Des personnes du village vous apprennent à utiliser de nouvelles commandes d'autres cherche de l'aide dont une femme dont l'enfant a été enlevé.
+Vous traversez un pont après l'avoir réparer avec vos nouvelles compétences et faites sortir le petit du repère des trolls.
+
+Ensuite vous continuez votre chemin et apprenez la commande 'sudo' qui donne le droit à toute action ou presque.
+
+## La quête pour activer le pouvoir du 'sudo'
+La commande de légende permet à ce stade uniquement de lire à travers les choses interdites, pas de les voir.
+Vous retourner à la bibliothèque et découvrez que c'est l' "acticat" qui vous permet cette prouesse.
+D'autres acti-trucs serait disséminés aux alentours de Terminus. Il est temps d'apprendre à utiliser 'find' pour partir à leur recherche.
+Vous commencez par chercher "actils" (pour voir les chemins et objets interdit avec 'sudo ls') et "actifind" (pour 'sudo find'), malheureusement se dernier est introuvable.
+
+(En cours de rédaction)
+
+## L'énigme des disparitions
+TODO
+
+## La quête pour rencontrer Magus
+TODO
+
