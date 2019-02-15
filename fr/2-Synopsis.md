@@ -24,5 +24,5 @@ Vos premiers efforts sont impromptumment récommpensés par un Vieil Homme qui v
 
 Ensuite, vous franchirez un portail que vous avait indiqué le Vieil Homme.
 Vous voilà dans le village de Terminus en pleine crise d'angoisse,
-un funeste personnage nommé Magus fait reigner la terreur sur le monde et s'en est déjà pris à des villages avoisinant.
+un funeste personnage fait reigner la terreur sur le monde et s'en est déjà pris à des villages avoisinant.
 
