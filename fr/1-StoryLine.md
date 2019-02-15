@@ -25,7 +25,7 @@ Ensuite, on complexifie l'histoire pour enlever le côté manichéen.
 
 # Idée concrète (Story Line)
 Sure, une jeune personne, se retrouve piégée dans un univers virtuel et fantaisiste après avoir approché de trop près les ordinateurs de la salle informatique de l'école.
-Sans moyen de parler, sans mains, sans jambes, elle devra apprendre à vivre dans ce nouveau monde avant de prétendre pouvoir rejoindre la réalité.
+Sans moyen de parler, sans mains, sans jambes, elle devra exploiter les possibilités de ce nouveau monde avant de prétendre pouvoir rejoindre la réalité.
 
 ## Où ça se passe ?
 Le jeu commence dans la "Réalité".
@@ -33,7 +33,6 @@ Ensuite, la situation s'emballe et le protagoniste est transporté dans un autre
 
 Le Système est une contrée fantaisiste (avec sa propre histoire et ses propres propriétés physiques).
 On y trouve le village nommé Terminus.
-
 
 ## Qui sont les personnages principaux ?
 
@@ -43,14 +42,13 @@ On y trouve le village nommé Terminus.
 * Qui c'est ? Le personnage principal; un enfant; 
 * Motivations ? Amnésie; sentiment de venir d'autre monde (quelques souvenirs limité à ce qui s'est passé dans la salle informatique); perdu dans un monde inconnu avec des règles différentes; quête personnelle
 * Avec quoi ? Son mode d'action ? Utilise la ligne de commande pour se déplacer, et interagir avec l'environnement
-* Genre : non défini
 * Typologie : déchu; bête et méchant; égoïste
 * Particularité : dans le système, il·elle est muet·te; les autres connaissent son nom uniquement parce que le nom de chaque individu est écris au dessus de sa tête.
 Une partie des personnes pensent que c'est un·e utilisateur·trice car aucun droit n'est visible, et qu'un nom d'utilisateur qui leur ai inconnu leur est disponible pendant les interactions.
 
-#### Souvenir de Sure - prélude - en dehors du système
+#### Souvenir de Sure - en dehors du système
 * Motivations ? Cyber-harcèlement (photo outrageante sur tous les postes informatiques); extérioriser sa colère et son désarrois;
-* Avec quoi ? Son mode d'action ?  Destructions des ordinateurs avec des coups de pieds;
+* Avec quoi ? Son mode d'action ?  Destructions d'ordinateurs ;
 
 ### Mandi
 * Univers : "Système" et "Réalité"
@@ -59,18 +57,16 @@ Une partie des personnes pensent que c'est un·e utilisateur·trice car aucun dr
 * Motivations ? Protéger son parc informatique; se débarrasser des personnes gênantes
 * Ses points faibles ? Procédures; doit rendre des comptes au chef d'établissement
 * Avec quoi ? Son mode d'action ? Emprisonnement et suppression
-* Genre : homme / on découvrira plus tard qu'il s'agit d'une femme
 * Typologie : seigneur maléfique; génie du mal; bien intentionné
 * Type de fin :  immobilisé par ancien complice / réapparait à la fin / reconnaissance du génie du méchant
 
 ### Rat
 * Univers : "Système"
 * Origine du nom ? 'rat riots' est l'anagramme de la partie 'istrator' dans Administrator
-* Qui c'est ? Personnage secondaire; alter égo de Mandi en désaccord avec les méthodes de l'admin; chef
+* Qui c'est ? Personnage secondaire; alter égo de Mandi en désaccord avec les méthodes de l'admin; se décrit comme une intelligence
 * Motivations ? Protéger les données de Terminus
 * Avec quoi ? Son mode d'action ? Messages (mesg/talk); aide le protagoniste secrètement dans sa quête
-* Typologie : intelligence artificielle; bien intentionné
-* Genre : femme (se décrit comme une intelligence)
+* Typologie : intelligence artificielle; bien intentionnée
 
 ## L'objectif
 
@@ -79,13 +75,7 @@ Sortie de Terminus; confrontation entre Sure et Mandi.
 
 # Déroulement
 ## Comment ça commence ? Comment est placé le décor ?
-Le protagoniste arrive dans une salle informatique (école) et découvre qu'une photo diffamante a été mise sur tous les postes.
-
-Son but est alors de détruire les ordinateurs de la salle informatique.
-L'univers se créé à la suite à une erreur informatique au démarrage d'un ordinateur vandalisé par la·le protagoniste qui est à cet instant emprisonné·e dans le système.
-(on peut alors suspecter la machine de vouloir se venger).
-
-Vient alors un accueil, comme si on venait de naître dans ce monde pour ensuite être projeté dans le village de Terminus.
+Un enfant humain vous raconte son aventure dans l'univers de la ligne de commande.
 
 ## Quel est le conflit entre protagoniste(s) et antagoniste(s) ?
 * Sure ne sait pas trop quel est son rôle, mais dans sa quête pour retrouver sa mémoire et rentrer chez soi, elle·il est entrainé·e à venir en aide aux personnes rencontrées.
@@ -111,17 +101,6 @@ Il y a plusieurs fins possibles :
 * Fin prématurée : Utilisation de la commandes 'sudo exit'; qui va directement à la fin Chaotique.
 
 # Résumé linéaire
-```
-TÂCHES RELATIVES À LA PAGE
-[x] Création
-[x] Ajout des idées - ici, tu tutoies
-[ ] Idées en cours de maturations - ici, tu tutoies
-[ ] Validation
-
-A PROPOS DU CONTENU : il s'agit d'une accroche pour "vendre" le jeu, donner envie de jouer.
-[ ] L'univers doit transparaître / monde fantastique
-[ ] Installer l'ambiance, ne pas décrire toutes les étapes
-```
 (export Vous = la joueuse/joueur)
 
 ## Point de départ
