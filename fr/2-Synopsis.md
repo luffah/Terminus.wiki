@@ -1,8 +1,8 @@
 ```
 TÂCHES RELATIVES À LA PAGE
 [x] Création
-[x] Ajout des idées - ici, tu tutoies
-[ ] Idées en cours de maturations - ici, tu tutoies
+[x] Ajout des idées
+[x] Idées en cours de maturations
 [ ] Validation
 
 A PROPOS DU CONTENU : il s'agit d'une accroche pour "vendre" le jeu, donner envie de jouer.
@@ -10,18 +10,19 @@ A PROPOS DU CONTENU : il s'agit d'une accroche pour "vendre" le jeu, donner en
 [ ] Installer l'ambiance, ne pas décrire toutes les étapes
 ```
 
-Vous incarner un gamin qui entre dans une salle informatique.
-Suite à des actions (destruction d'ordinateur ou appui bouton pour allumer), vous êtes téléporté dans l'univers de la ligne de commande de Terminus.
+Un enfant humain vous raconte son aventure dans l'univers de la ligne de commande.
 
-Vous vous réveillé dans un lieu qui vous servira de référence (le point de départ).
-Il faudra apprendre avec différents personnages (Palourde; Poney; Professeur) les bases de cet univers. (tutoriel)
-Pour confirmer, poursuivre l'apprentissage de manière autonome, un Vieil Homme vous fournit un manuscrit (magique, il se rempli tout seul) contenant le manuel d'utilisation de tous ce qui est appris.
+Cela commence évidemment par son arrivée dans une salle informatique.
+L'enfant se pose devant l'écran, et là plus rien.
+Écran vide.
 
-Ensuite, vous franchissez un portail que vous avait indiqué le Vieil Homme.
-Vous voilà dans la ville de Terminus, dans laquelle règne une légère ambiance de terreur (à cause d'un funeste personnage).
+Vous attérissez dans un monde mystérieux, sombre, sans dimension, où la notion d'espace a été remplacée par le concept abstrait de répertoire. 
+Pour retourner dans le monde normal, il faudra apprendre. 
 
-Vous rencontrez différents personnages, certains vous apprennent à utiliser de nouvelles commandes (touch, cp, rm, mkdir, grep), d'autres cherche de l'aide dont une femme dont l'enfant a été enlevé.
-Vous traversez un pont après l'avoir réparer avec vos nouvelles compétences et aller aider à sortir un enfant gardé par des trolls.
-Cet enfant n'est autre que le gamin incarné au début.
+Il faudra apprendre en allant à la rencontre de différents personnages (Poney et Prof) les bases de cet univers.
+Vos premiers efforts sont impromptumment récommpensés par un Vieil Homme qui vous donne quelques indices sure votre quête et un manuscrit magique fournissant de l'aide sur tout type d'action qu'il vous est possible de réaliser. 
 
-Ensuite vous continuez le chemin en avant et apprenez à utiliser la commande 'sudo' qui donne le droit à toute action ou presque.
+Ensuite, vous franchirez un portail que vous avait indiqué le Vieil Homme.
+Vous voilà dans le village de Terminus en pleine crise d'angoisse,
+un funeste personnage nommé Magus fait reigner la terreur sur le monde et s'en est déjà pris à des villages avoisinant.
+
