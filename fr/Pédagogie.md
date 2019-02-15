@@ -113,6 +113,7 @@ Parmi les objectifs ultérieurs, on peut s'inspirer des commandes notées sur le
 | pipe `\| `            | 2      | Pas encore     |         |       |
 | redirection  `>` `>>` | 2      | Pas encore     |         |       |
 | redirection  `<` | 2      | Pas encore     |         |       |
+| tee                   | Pas encore     |         |       |
 |                       |        |                |         |       |
 
 ### Facilités du shell
