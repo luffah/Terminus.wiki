@@ -129,6 +129,7 @@ Au bout de 10 occurences de `mv`, on peut estimer que l'accoutumance est faite.
 * Utilisation des options `-u`
 #### Maitrise
 * Utilisation des options `-n`, `-t`, `-T`
+* Utilisation de `{}` pour renommer `mv folder/file{a,b}`
 
 ------------------
 
@@ -143,6 +144,7 @@ Au bout de 10 occurences de `cp`, on peut estimer que l'accoutumance est faite.
 * Utilisation de l'option `-r`
 #### Maitrise
 * Utilisation des options `-u`, `-T`
+* Utilisation de `{}` pour renommer `cp folder/file{a,b}`
 
 
 ------------------

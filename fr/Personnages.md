@@ -20,7 +20,12 @@ Visuel :
 ![Enfant dégenré](../raw/master/src/img/item_boy.png)
 
 
-Le personnage que tu penses incarner : une enfant qui après s'être énervée contre des ordinateurs se retrouve piégée dans le monde de Terminus (le monde de la ligne de commande).
+La personne que tu penses incarner, qui se retrouve piégée dans le monde de Terminus (le monde de la ligne de commande).
+
+
+Personnalité:
+(Se retrouve dans les descriptions textuelles)
+Apathique, au début. La personnalité doit évolué selon les choix.
 
 
 # Enfant kidnappé
